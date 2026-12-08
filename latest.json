@@ -1,9 +1,12 @@
 {
     "changelog": [
-        "alza+ products fix for mac"
+        "UI fixes and changes",
+        "CDMC Captcha acc gen added",
+        "Alza SK support in beta",
+        "More tweaks"
     ],
-    "url": "https://github.com/m4xmax/DustifyAIO-releases/releases/download/v1.15.2/DustifyAIO.exe",
-    "version": "1.15.2",
-    "_cache_bust": "2026-11-17T23:11:07.948399Z",
-    "notes": "Changelog v. 1.15.2"
+    "url": "https://github.com/m4xmax/DustifyAIO-releases/releases/download/v1.16.0/DustifyAIO.exe",
+    "version": "1.16.0",
+    "_cache_bust": "2026-12-08T14:42:54.631983Z",
+    "notes": "Changelog v. 1.16"
 }
