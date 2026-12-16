@@ -1,12 +1,16 @@
 {
     "changelog": [
-        "UI fixes and changes",
-        "CDMC Captcha acc gen added",
-        "Alza SK support in beta",
-        "More tweaks"
+        "Added tolarie",
+        "Alza SK fully working",
+        "Acc gens fixed + added",
+        "Bot protection tweaks",
+        "UI optimalization + tweaks",
+        "New success post option in Stats!",
+        "Better proxy handling",
+        "Cernyrytir PPL fixed"
     ],
-    "url": "https://github.com/m4xmax/DustifyAIO-releases/releases/download/v1.16.0/DustifyAIO.exe",
-    "version": "1.16.0",
-    "_cache_bust": "2026-12-08T14:42:54.631983Z",
-    "notes": "Changelog v. 1.16"
+    "url": "https://github.com/m4xmax/DustifyAIO-releases/releases/download/v1.17.0/DustifyAIO.exe",
+    "version": "1.17.0",
+    "_cache_bust": "2026-12-16T23:29:25.142523Z",
+    "notes": "Changelog v. 1.17"
 }
