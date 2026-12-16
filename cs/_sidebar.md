@@ -3,6 +3,8 @@
 - [Stažení a spuštění](stazeni-bota.md)
 - [Profiles](profiles.md)
 - [Tasks](tasks.md)
+- [Alza (CZ + SK)](alza.md)
+- [Tolarie](tolarie.md)
 - [Proxies](proxies.md)
 - [Generator](generator.md)
 - [Settings](settings.md)

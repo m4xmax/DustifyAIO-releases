@@ -51,4 +51,6 @@ Použij když:
 
 V tabulce uvidíš stav tasku (running, waiting, success, error, …). Čeká-li bot na SMS / 3DS / payment, sleduj UI i Discord webhook.
 
+Shop-specifické statusy (Alza+, purchase limit, IP block, Tolarie „pay in email“) najdeš v [Alza](alza.md), [Tolarie](tolarie.md) a [Proxies](proxies.md).
+
 Detail shopů řeš v [Profiles](profiles.md) — správný profil je základ successu.

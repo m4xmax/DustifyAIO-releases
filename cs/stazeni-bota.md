@@ -28,6 +28,8 @@ Bot se **aktualizuje automaticky**.
 1. O nové verzi se dozvíš na Discordu
 2. Stačí bota **vypnout a znovu zapnout** — update se stáhne sám
 
+**Mac:** když si novou verzi stáhneš ručně, otevři ji normálně — už se nepřepne na starší kopii v Aplikacích. Na Macu (a na každém novém PC) udělej u Alza profilů jednou **Alza login**, viz [Alza](alza.md).
+
 Není potřeba znovu stahovat celý setup. Po větším releasu sleduj Discord changelog.
 
 ## Export / import a backupy

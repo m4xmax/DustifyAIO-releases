@@ -19,3 +19,12 @@ V UI můžeš:
 - **testovat postupně** a vidět, jak na tom jednotlivé IP jsou
 
 Doporučení: před dropem / větším runem nejdřív otestuj group. Bad proxy vyhoď, ať ti nekazí session.
+
+## Blokace shopů
+
+Když shop zablokuje tvou IP, task to napíše:
+
+- Alza: `Waiting for restock... (IP blocked by Alza — use proxies)`
+- CDMC / Toredo: `... (IP blocked by shop protection, cooldown …s)`
+
+Bot pak na té IP chvíli počká, aby blokaci neprodlužoval. **Jediné řešení je jiná IP** — proxy group u tasku. S rotací proxies bot přepne na další proxy sám. Hodně tasků na jeden produkt z jedné IP = rychlejší blokace.

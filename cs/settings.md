@@ -19,3 +19,7 @@ Bez webhooku snadno přehlédneš payment window nebo order detaily.
 V Settings můžeš nastavit **global delays**.
 
 Pokud nevíš, co děláš, nic neměň. Špatné delaye můžou zhoršit success rate nebo zvýšit error rate.
+
+## Alza checkout
+
+Výchozí je **Auto (smart race)** — doporučeno. **Neměň to**, pokud přesně nevíš, co děláš. Změna kanálu je na vlastní riziko. Víc v [Alza](alza.md).

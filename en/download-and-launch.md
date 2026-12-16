@@ -28,6 +28,8 @@ The bot **updates automatically**.
 1. You’ll hear about new versions on Discord
 2. Just **quit and reopen** the bot — the update downloads on its own
 
+**Mac:** if you download a new version manually, just open it — it no longer switches to an older copy in Applications. On Mac (and on any new PC) do **Alza login** once for your Alza profiles, see [Alza](alza.md).
+
 You usually don’t need to re-download the full setup. After bigger releases, check the Discord changelog.
 
 ## Export / import & backups

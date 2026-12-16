@@ -51,4 +51,6 @@ Use it when:
 
 The table shows task state (running, waiting, success, error, …). If the bot waits for SMS / 3DS / payment, watch both the UI and Discord webhooks.
 
+Shop-specific statuses (Alza+, purchase limit, IP block, Tolarie “pay in email”) are explained in [Alza](alza.md), [Tolarie](tolarie.md) and [Proxies](proxies.md).
+
 Shop-specific setup lives mainly in [Profiles](profiles.md) — a correct profile is the foundation of success.

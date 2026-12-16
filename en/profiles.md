@@ -32,11 +32,14 @@ Shoptet-based → you can run **guest** (no CDMC-specific account required).
 
 **Alza:**
 
-- **Run with accounts** — guest can bug / error out
+- **Run with accounts that have a password** — without a password it is web guest only, which **can’t buy Alza+ products**
 - The module is mainly ready for **Pokémon** products
+- Set **Alza account: CZ / SK** on the profile (generator accounts are set automatically)
+- On Mac, a new PC and for SK accounts click **Alza login** until the profile shows **Alza session**
 - Create accounts in the [Generator](generator.md) — they sync into Profiles
 - **Don’t forget to enable Alzaboxy**
 - Payment is **only after pickup from the Alzabox**
+- Full details: [Alza (CZ + SK)](alza.md)
 
 **Toredo:**
 
@@ -67,9 +70,17 @@ Same logic as CDMC (Shoptet):
 - You must **create / generate accounts yourself**
 - Only **real existing accounts** can be added — no guest checkout
 - Store **pickup** is available
-- **Don’t forget to select a pickup point**
+- **Don’t forget to select a pickup point** — find the PPL pickup point with **Browse** (works again since 1.17.0)
 - A **payment link** is generated and clicking it takes you straight into payment — again, pay **ASAP**
 - Alternative: **pickup**
+
+**Tolarie:**
+
+- **Accounts only** — no guest checkout, password required
+- **Confirm** every new account in your email
+- Delivery: store pickup in Pardubice **or** a PPL pickup point (CZ and SK)
+- After checkout, **payment details arrive by email** from Tolarie — pay using them
+- Details: [Tolarie](tolarie.md)
 
 **Shopify:**
 

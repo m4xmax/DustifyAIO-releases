@@ -32,11 +32,14 @@ Jde o Shoptet → můžeš běžet **guest** (nemusíš mít účet vytvořený 
 
 **Alza:**
 
-- **Doporučeno běhat s účty** — guest může bugovat / končit errorem
+- **Doporučeno běhat s účty s heslem** — bez hesla jen web guest, který **nekoupí Alza+ produkty**
 - Modul je primárně ready pro **Pokémon** produkty
+- U profilu vyber **Alza account: CZ / SK** (účty z generatoru se nastaví samy)
+- Na Macu, novém PC a u SK účtů klikni na **Alza login**, dokud profil neukáže **Alza session**
 - Nové účty si udělej v [Generatoru](generator.md) — propsou se do Profiles
 - **Nezapomeň mít zaškrtnuté Alzaboxy**
 - Platba je **až po vyzvednutí z Alzaboxu**
+- Vše podrobně: [Alza (CZ + SK)](alza.md)
 
 **Toredo:**
 
@@ -67,9 +70,17 @@ Stejná logika jako u CDMC (Shoptet):
 - Účty si musíš **generovat / zakládat sám**
 - Přidávají se **jen reálně existující účty** — guest checkout tady ne
 - Je možnost **pickup na prodejně**
-- **Nezapomeň vybrat pickup point**
+- **Nezapomeň vybrat pickup point** — PPL výdejní místo najdeš přes **Browse** (od 1.17.0 opět funguje)
 - Generuje se **payment link**, který tě po kliknutí hned hodí do platby — znovu je potřeba **ASAP zaplatit**
 - Alternativa: **pickup**
+
+**Tolarie:**
+
+- **Jen s účtem** — guest checkout neexistuje, heslo je povinné
+- Nový účet **potvrď v e-mailu**
+- Doručení: prodejna Pardubice, **nebo** PPL výdejní místo (CZ i SK)
+- Po checkoutu přijdou **platební údaje e-mailem** od Tolarie — zaplať podle nich
+- Podrobně: [Tolarie](tolarie.md)
 
 **Shopify:**
 
